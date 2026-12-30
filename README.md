@@ -59,7 +59,7 @@ Food & Dining, Dining & Bars, Shopping & Retail, Travel, Transportation, Health 
 
 **1. Clone and set up the environment**
 ```bash
-git clone https://github.com/YOUR_USERNAME/FinTracker.git
+git clone https://github.com/Stephen-Agyemang/FinTracker.git
 cd FinTracker
 python -m venv venv
 source venv/bin/activate
